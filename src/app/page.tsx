@@ -56,7 +56,7 @@ export default function LandingPage() {
       <HeroSplitDoubleCarousel
       background={{
         variant: "gradient-bars"}}
-      title="The White Cashew"
+      title="The White Cashew: Your Rooftop Oasis of Culinary Bliss"
       description="Experience the bliss. A rooftop restaurant where perfect ambiance, taste, and quality unite for exquisite North Indian, Asian, and Continental delights."
       leftCarouselItems={[
         {
